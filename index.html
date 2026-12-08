@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>أذكار الصباح</title>
+<meta name="description" content="أذكار الصباح كاملة مع عدّاد للتكرار، تعمل على الموبايل بدون تحميل.">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1f7a6b">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap">
 <style>
 :root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2a26;--muted:#7a7566;--accent:#1f7a6b;--accent2:#e0a93b;--line:#e6dfcf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -125,6 +129,7 @@ document.getElementById('theme').onclick=()=>{
   r.setAttribute('data-theme',dark?'light':'dark');
 };
 load();render();
+if('serviceWorker' in navigator){navigator.serviceWorker.register('service-worker.js')}
 </script>
 </body>
 </html>
